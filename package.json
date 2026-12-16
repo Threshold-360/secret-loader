@@ -1,6 +1,6 @@
 {
   "name": "@threshold-360/secret-loader",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "main": "index.js",
   "bin": "bin.js",
   "repository": {
@@ -10,7 +10,7 @@
     "test": "node bin.js"
   },
   "dependencies": {
-    "@bitwarden/cli": "^2025.2.0",
+    "@bitwarden/cli": "2026.11.2",
     "dotenv": "^16.3.1",
     "pkg-dir": "^5.0.0",
     "shelljs": "^0.8.5"
